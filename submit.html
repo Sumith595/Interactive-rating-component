@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+    <link rel="stylesheet" href="style.css">
+    <title>Submit</title>
+</head>
+<body>
+    <!-- Thank you state start -->
+<div class="card">
+    <img src="./images/illustration-thank-you.svg" alt="thank you image" class="thank-you-image">
+    
+    <div class="rating-pill" id="rating-pill">You selected <span id="selected-rating"></span> out of 5</div>
+    
+
+  <h3>Thank you!</h3>
+
+  <p>We appreciate you taking the time to give a rating. If you ever need more support, don't hesitate to get in touch!</p>
+
+<div>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    const rating = localStorage.getItem('selectedRating');
+    const spanElement = document.getElementById('selected-rating');
+    
+    console.log('Retrieved from localStorage:', rating);
+    console.log('Span element:', spanElement);
+    
+    if(spanElement && rating) {
+      spanElement.textContent = rating;
+      console.log('Set span text to:', rating);
+    }
+  });
+</script>
+  
+  <!-- Thank you state end -->
+</body>
+</html>
